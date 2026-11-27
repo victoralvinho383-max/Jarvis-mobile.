@@ -1,0 +1,29 @@
+JARVIS AI MOBILE - PROTOTIPO 0.1
+
+O QUE ESTA VERSAO FAZ
+- Interface futurista adaptada para celular.
+- Conversa por texto.
+- Reconhecimento de voz no navegador compatível.
+- Resposta falada em português.
+- Alguns comandos demonstrativos.
+
+IMPORTANTE
+Esta primeira versão ainda NÃO usa um modelo de IA real e não controla o Android.
+O reconhecimento de voz depende do navegador e da conexão com a internet.
+
+COMO TESTAR NO ANDROID
+1. Extraia o ZIP em um serviço de hospedagem estática confiável (por exemplo, GitHub Pages).
+2. Publique os arquivos mantendo a estrutura da pasta.
+3. Abra o endereço HTTPS no Chrome.
+4. Permita o microfone quando solicitado.
+5. No menu do Chrome, escolha "Adicionar à tela inicial" ou "Instalar app".
+
+PRÓXIMA ETAPA: CONECTAR IA
+Para conectar um modelo de IA de verdade, precisamos de um pequeno backend HTTPS que guarde a chave da API em segredo.
+NÃO coloque uma chave secreta diretamente em app.js, HTML ou no repositório público.
+Não compartilhe senhas ou chaves de API no chat.
+
+LIMITES E PRIVACIDADE
+- O protótipo não escuta continuamente em segundo plano.
+- O microfone só é ativado quando você toca no botão.
+- Não executa ações no celular sem integração e permissões próprias.

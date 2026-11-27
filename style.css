@@ -1,0 +1,13 @@
+:root{color-scheme:dark;--cyan:#55eaff;--blue:#168dff;--bg:#040a13}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 30%,#102b46 0,#071321 42%,#03070d 100%);color:#dffaff;font-family:system-ui,Arial,sans-serif;min-height:100vh}
+.app{max-width:680px;margin:auto;padding:30px 20px 22px;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+header{text-align:center}h1{letter-spacing:.24em;font-size:clamp(27px,7vw,42px);margin:8px 0;color:#d9fbff;text-shadow:0 0 18px #23cfff}.eyebrow,.panel-title,footer{font-size:10px;letter-spacing:.2em;color:#55cce7}header p{font-size:10px;letter-spacing:.13em;color:#74a9bd}
+.core-wrap{height:260px;width:260px;position:relative;display:grid;place-items:center;margin:24px 0}
+.ring,.core{position:absolute;border-radius:50%;}.ring{border:1px solid #37cfff66;box-shadow:0 0 20px #00bfff22,inset 0 0 20px #00bfff15}.r1{inset:8px;animation:spin 18s linear infinite;border-top:2px solid var(--cyan)}.r2{inset:28px;border-style:dashed;animation:spin 24s linear infinite reverse}.core{width:145px;height:145px;background:radial-gradient(circle,#1b9cce,#07385d 60%,#06182b);border:2px solid #65edff;box-shadow:0 0 35px #00cfff99,inset 0 0 30px #5beaff66;display:grid;place-items:center}.core span{font-size:72px;font-weight:200;color:#dffcff;text-shadow:0 0 22px white}
+@keyframes spin{to{transform:rotate(360deg)}}
+.controls{display:flex;gap:10px;width:100%;max-width:430px}.controls button{flex:1;padding:14px 9px;border-radius:8px;font-weight:700;letter-spacing:.04em}
+button{border:1px solid #4bdcf2;background:#09243a;color:#dffaff;cursor:pointer}.primary{background:linear-gradient(120deg,#087cae,#07518a);box-shadow:0 0 20px #00bfff33}.secondary{border-color:#31627a}
+.panel{width:100%;margin-top:25px;border:1px solid #2b7790;background:#04111edb;border-radius:12px;padding:15px;box-shadow:0 0 28px #00aaff12}.panel-title{margin-bottom:12px}.chat{height:190px;overflow:auto;font-size:14px;line-height:1.5}.chat p{margin:0 0 12px;white-space:pre-wrap}.bot{color:#a9efff}.user{color:#fff;text-align:right}
+form{display:flex;gap:8px;border-top:1px solid #1c5067;padding-top:12px}input{min-width:0;flex:1;background:#071a2a;border:1px solid #24566b;border-radius:6px;padding:12px;color:white}form button{padding:0 15px;border-radius:6px}
+footer{margin-top:auto;padding-top:25px;text-align:center}
+@media(max-width:390px){.core-wrap{height:225px;width:225px}.core{width:125px;height:125px}.controls{flex-direction:column}}

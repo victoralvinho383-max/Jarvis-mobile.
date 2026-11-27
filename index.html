@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06101f"><meta name="description" content="JARVIS AI, assistente pessoal para Android">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>JARVIS AI</title>
+</head>
+<body>
+<main class="app">
+  <header><div class="eyebrow">STARK INTERFACE // MOBILE</div><h1>J.A.R.V.I.S.</h1><p id="status">SISTEMA ONLINE · AGUARDANDO COMANDO</p></header>
+  <section class="core-wrap" aria-label="Controles de voz">
+    <div class="ring r1"></div><div class="ring r2"></div><div class="core"><span>J</span></div>
+  </section>
+  <div class="controls">
+    <button id="listen" class="primary">🎙️ FALAR COM JARVIS</button>
+    <button id="stop" class="secondary">■ PARAR VOZ</button>
+  </div>
+  <section class="panel">
+    <div class="panel-title">CANAL DE COMUNICAÇÃO</div>
+    <div id="chat" class="chat"><p class="bot">JARVIS: Boa noite. Sistemas básicos inicializados. Toque no botão e fale comigo.</p></div>
+    <form id="form"><input id="message" autocomplete="off" placeholder="Digite uma mensagem..." aria-label="Mensagem"><button>ENVIAR</button></form>
+  </section>
+  <footer>JARVIS MOBILE · PROTÓTIPO 0.1</footer>
+</main>
+<script src="app.js"></script>
+</body></html>
